@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+      <div class="container">
+        <div class="one">
+                <input type="text" id="first" placeholder="Enter your location">
+               <button id="second"><i  class="fa-solid fa-magnifying-glass"></i></button>
+         </div>
+         <div class="error">
+          <p>Invalid city name</p>
+         </div>
+         <div class="weather_img">
+            <img id="i1" src="clear.png" alt="" width="25%">
+            <h1 class="common" id="temp1">25°C</h1>
+            <h2 class="common" id="city">Mumbai</h2>
+            <div class="last">
+              <div class="details">
+              <img src="./snow.png" alt="" width="50px">
+                <p id="humidity">50%</p>
+                <p>humidity</p>
+              </div>
+              <div class="details">
+                <img src="./mist.png" alt="" width="50px">
+                <p id="wind">10km/h</p>
+                <p>wind speed</p>
+            </div>
+         </div>
+         </div>
+       </div>
+       
+     
+    <script src="app.js"></script>
+</body>
+</html>

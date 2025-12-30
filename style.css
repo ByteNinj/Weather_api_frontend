@@ -1,0 +1,138 @@
+@media(max-width:700px)
+{
+    *{
+        margin: 0px;
+        padding: 0px;
+    }
+    body
+    {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .container{
+        width:300px;
+        height:500px;
+       display: flex;
+       flex-direction: column;
+      align-items: center;
+       background: linear-gradient(rgb(131, 219, 234),rgb(17, 191, 207));
+        border-radius: 10px;
+    }
+   .one
+   {
+        margin-top: 30px;
+   }
+    
+    #first{
+        padding: 10px;
+        border-radius: 20px;
+        border: none;
+    }
+    #second{
+        padding: 10px;
+        border-radius: 20px;
+        border: none;
+        
+    }
+    .weather_img
+    {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-top: 40px;
+        color: white;
+    }
+    #temp1
+    {
+        margin-top: 40px;
+    }
+    
+    
+    .last
+    {
+        display: flex;
+        margin-top: 30px;
+    }
+    .details{
+        margin: 30px;
+       
+    }
+   .error
+   {
+    color: red;
+    display: none;
+   }
+}
+
+@media(min-width:701px)
+{
+    *{
+        margin: 0px;
+        padding: 0px;
+    }
+
+     body
+    {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .container{
+        width:300px;
+        height:500px;
+       display: flex;
+       flex-direction: column;
+      align-items: center;
+       background: linear-gradient(rgb(131, 219, 234),rgb(17, 191, 207));
+        border-radius: 10px;
+    }
+
+    .one
+   {
+        margin-top: 30px;
+   }
+    
+    #first{
+        padding: 10px;
+        border-radius: 20px;
+        border: none;
+    }
+    #second{
+        padding: 10px;
+        border-radius: 20px;
+        border: none;
+        
+    }
+
+     .weather_img
+    {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-top: 40px;
+        color: white;
+    }
+    #temp1
+    {
+        margin-top: 40px;
+    }
+    
+    
+    .last
+    {
+        display: flex;
+        margin-top: 30px;
+    }
+    .details{
+        margin: 30px;
+       
+    }
+   .error
+   {
+    color: red;
+    display: none;
+   }
+}
